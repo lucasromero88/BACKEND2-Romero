@@ -1,0 +1,20 @@
+<div class="container">
+    <h2>Bienvenido, {{user.first_name}}! 👋</h2>
+    <p>Has iniciado sesión exitosamente. Tus datos fueron validados.</p>
+
+    <div class="profile-card">
+        <h4>Detalles del Usuario</h4>
+        <p><span>Nombre completo:</span> {{user.first_name}} {{user.last_name}}</p>
+        <p><span>Email:</span> {{user.email}}</p>
+        <p><span>Edad:</span> {{user.age}}</p>
+        <p><span>Rol:</span> **{{user.role}}**</p>
+        
+        {{#if user.cart}}
+            <p><span>ID de Carrito:</span> <code>{{user.cart._id}}</code></p>
+        {{/if}}
+    </div>
+    
+    <div class="link-group">
+        <a href="/logout">Cerrar Sesión</a>
+    </div>
+</div>
