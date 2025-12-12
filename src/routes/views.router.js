@@ -24,6 +24,7 @@ router.get('/current',
     async (req, res) => {
       
         const user = await User.findById(req.user.id).lean(); 
+        
         res.render('current', { user });
     }
 );
