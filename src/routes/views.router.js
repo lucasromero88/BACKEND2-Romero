@@ -9,6 +9,15 @@ router.get('/', (req, res) => res.render('login'));
 router.get('/login', (req, res) => res.render('login'));
 router.post('/login', loginUser);
 
+
+router.get('/forgot-password', (req, res) => res.render('forgotPassword'));
+
+
+router.get('/reset-password', (req, res) => {
+    const { token } = req.query;
+    res.render('resetPassword', { token });
+});
+
 router.get('/register', (req, res) => res.render('register'));
 router.post('/register', registerUser);
 

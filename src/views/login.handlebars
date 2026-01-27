@@ -1,15 +1,10 @@
+
 <div class="container">
     <h2>Iniciar Sesión</h2>
     
     {{#if error}}
         <p class="error">
-            {{#if (eq error 'InvalidCredentials')}}
-                Credenciales inválidas. Verifica tu email y contraseña.
-            {{else if (eq error '401')}}
-                Acceso no autorizado. Inicia sesión para continuar.
-            {{else}}
-                Ocurrió un error.
-            {{/if}}
+            {{#if (eq error 'InvalidCredentials')}} Credenciales inválidas. {{else}} Ocurrió un error. {{/if}}
         </p>
     {{/if}}
 
@@ -26,6 +21,6 @@
     </form>
 
     <div class="link-group">
-        <a href="/register">¿No tienes cuenta? Regístrate</a>
+        <p><a href="/forgot-password">¿Olvidaste tu contraseña?</a></p> <a href="/register">¿No tienes cuenta? Regístrate</a>
     </div>
 </div>

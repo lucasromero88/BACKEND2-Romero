@@ -1,5 +1,6 @@
 import { Router } from 'express';
-import { registerUser, getUsers, getUserById, updateUser, deleteUser } from '../controllers/user.controller.js'; 
+// import { registerUser, getUsers, getUserById, updateUser, deleteUser } from '../controllers/user.controller.js'; 
+import { registerUser, getUsers, getUserById, updateUser, deleteUser } from '../controllers/user.controller.js';
 import { isUserLoggedIn, checkAdmin } from '../middleware/auth.js';
 
 const usersRouter = Router();

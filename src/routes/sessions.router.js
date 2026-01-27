@@ -1,6 +1,9 @@
 import { Router } from 'express';
 import passport from 'passport';
 
+import { requestPasswordReset, resetPassword } from '../controllers/user.controller.js';
+
+
 const sessionsRouter = Router();
 
 sessionsRouter.get('/current', 
@@ -16,6 +19,9 @@ sessionsRouter.get('/current',
         });
     }
 );
+
+sessionsRouter.post('/request-reset', requestPasswordReset);
+sessionsRouter.post('/reset-password', resetPassword);
 
 sessionsRouter.get('/unauthorized', (req, res) => {
     res.status(401).json({ 
